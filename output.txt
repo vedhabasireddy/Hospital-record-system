@@ -1,0 +1,142 @@
+Select Role:
+1. Admin
+2. Receptionist
+3. Doctor
+Enter choice: Username (press Enter to use default): Password: 
+Welcome Alice
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+Enter Patient ID: Enter Name: Enter Age: Enter Disease: ✅ Patient added successfully!
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+Enter Patient ID: Enter Name: Enter Age: Enter Disease: ✅ Patient added successfully!
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+Enter Appointment ID: Enter Patient ID: Enter Doctor ID: Enter DateTime (yyyy-MM-ddTHH:mm): Enter Fee: ✅ Appointment booked!
+✅ Appointment booked!
+Appointment Details: A1 | Doctor: D1 | Patient: P1 | Time: 2025-12-16T10:00
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+Enter Appointment ID: Enter Patient ID: Enter Doctor ID: Enter DateTime (yyyy-MM-ddTHH:mm): Enter Fee: ❌ Appointment conflict detected!
+❌ Appointment conflict detected!
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+Enter Patient ID: ✅ Room R1 allocated to P1
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+Enter Patient ID: ✅ Room R2 allocated to P2
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+R1 | Occupied by P1
+R2 | Occupied by P2
+R3 | Available
+R4 | Available
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+P4 | charlie | 35 | Allergy
+A2 | Johnas | 45 | Cancer
+P4 | Charlie | 35 | Allergy
+A1 | Charlie | 35 | Fever
+P1 | Charlie | 25 | Fever
+P2 | Johnas | 24 | Cold
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+Enter Bill ID: Enter Patient ID: Enter Days Stayed: Enter Room Rate: 
+===== BILL =====
+Patient: P1
+Room Charges: 10000.0
+Service Charges: [500.0, 300.0, 250.0]
+Doctor Fees: 500.0
+------------------
+TOTAL = 11550.0
+
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
+Enter Bill ID: Enter Patient ID: Enter Days Stayed: Enter Room Rate: 
+===== BILL =====
+Patient: P2
+Room Charges: 5000.0
+Service Charges: [500.0, 300.0, 250.0]
+Doctor Fees: 0.0
+------------------
+TOTAL = 6050.0
+
+
+Receptionist Menu:
+1. Add Patient
+2. View Patients
+3. Book Appointment
+4. View Rooms
+5. Allot Room
+6. Calculate Bill
+7. Exit
